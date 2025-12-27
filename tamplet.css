@@ -1,0 +1,1168 @@
+/* ===== RESET & BASE STYLES ===== */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    font-family: "Nunito", sans-serif;
+    overflow-x: hidden;
+}
+
+/* Hide scrollbar */
+body::-webkit-scrollbar {
+    display: none;
+}
+
+body {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+/* ===== HEADER SECTION ===== */
+.jeff-lerner {
+    width: 100%;
+    min-height: 100vh;
+    background: url(Ellipse\ 1.svg) no-repeat right 0px top 0;
+    background-size: auto;
+    position: relative;
+}
+
+/* ===== NAVIGATION ===== */
+.nav-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 100px;
+    border-bottom: 1px solid rgba(3, 43, 67, 0.15);
+    position: relative;
+}
+
+.logo img {
+    width: 320px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Mobile Toggle Button - Hidden on Desktop */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 28px;
+    color: #032B43;
+    cursor: pointer;
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 1000;
+}
+
+/* Navigation Links */
+.nav-links {
+    display: flex;
+    gap: 60px;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    font-family: "Nunito", sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #2065B0;
+    transform: scale(1.1);
+}
+
+/* CTA Button */
+.nav-cta-btn {
+    border: 1px solid #032B43;
+    border-radius: 20px;
+    padding: 15px 25px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.nav-cta-btn a {
+    color: black;
+    text-decoration: none;
+    font-size: 16px;
+    font-family: "Nunito", sans-serif;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.nav-cta-btn:hover {
+    background-color: #032B43;
+}
+
+.nav-cta-btn:hover a {
+    color: white;
+}
+
+/* ===== MAIN CONTENT ===== */
+.jeff-content {
+    width: 100%;
+    height: 900px;
+    display: flex;
+    align-items: center;
+    background: url(Ellipse\ 2.svg) no-repeat right -120px bottom 0;
+    background-size: auto;
+}
+
+.jeff-content .left {
+    flex: 1;
+    padding: 0 0 0 160px;
+}
+
+.arow {
+    position: absolute;
+    left: 0;
+    top: 50%;
+    width: 100px;
+    height: auto;
+}
+
+.left h1 {
+    font-size: 48px;
+    font-family: "Roboto", sans-serif;
+    line-height: 75px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.founder {
+    color: #FFAE42;
+    font-weight: 700;
+}
+
+.left p {
+    font-family: "Nunito", sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 43px;
+    margin: 20px 0 30px 0;
+}
+
+.jeff-content .right {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-right: 100px;
+}
+
+.jeff-content .right img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    object-fit: contain;
+    transform: rotate(-14deg);
+}
+
+/* ===== BUTTONS ===== */
+.info {
+    padding-top: 20px;
+    display: flex;
+    gap: 20px;
+}
+
+.jeff-cta-btn, .strt-btn {
+    border-radius: 20px;
+    padding: 15px 25px;
+    text-align: center;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.jeff-cta-btn {
+    background: #032B43;
+    border: 1px solid #032B43;
+}
+
+.strt-btn {
+    background: #2065B0;
+    border: 1px solid #2065B0;
+}
+
+.jeff-cta-btn a, .strt-btn a {
+    color: white;
+    text-decoration: none;
+    font-family: "Nunito", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.jeff-cta-btn:hover, .strt-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* ===== TRUSTED BY SECTION ===== */
+.trusted-by {
+    width: 100%;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    border-top: 1px solid #032B4347;
+    border-bottom: 1px solid #032B4347;
+}
+
+.t-inner {
+    flex: 0 0 auto;
+    text-align: center;
+    border-right: 2px solid #032B4347;
+    padding: 20px 55px;
+}
+
+.t-inner h5 {
+    font-family: "Roboto", sans-serif;
+    font-size: 60px;
+    font-weight: 700;
+}
+
+.trusted {
+    color: #032B43;
+}
+
+.by {
+    color: #FFAE42;
+}
+
+.t-logos {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 70px;
+    overflow-x: auto;
+    padding: 0 50px;
+}
+
+.t-logos::-webkit-scrollbar {
+    display: none;
+}
+
+.t-logos {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.t-logos img {
+    height: 50px;
+    width: auto;
+    object-fit: contain;
+    filter: grayscale(100%);
+    transition: all 0.3s ease;
+}
+
+.t-logos img:hover {
+    filter: grayscale(0%);
+}
+
+/* ===== COACHING SECTION ===== */
+.coaching-ctnt {
+    min-height: 100vh;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    grid-template-rows: auto auto;
+    gap: 50px;
+    padding: 100px;
+    background: #F2F8FF;
+    align-items: center;
+}
+
+.male, .female {
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    position: relative;
+}
+
+.male {
+    background: url(Ellipse\ 3.svg) no-repeat left 40px top 40px;
+}
+
+.female {
+    background: url(Ellipse\ 4.svg) no-repeat right 110px bottom 20px;
+}
+
+.male img, .female img {
+    width: 500px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 50px;
+}
+
+.coaching, .why {
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.coaching {
+    text-align: left;
+}
+
+.why {
+    text-align: left;
+}
+
+.coaching h2, .why h2 {
+    font-family: "Roboto", sans-serif;
+    font-size: 48px;
+    line-height: 68px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.coaching p, .why p {
+    font-family: "Nunito", sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 48px;
+    color: #333;
+}
+
+/* ===== PROCESS SECTION ===== */
+.process {
+    width: 100%;
+    padding: 100px 80px;
+    background: #fff;
+    text-align: center;
+}
+
+.process h2 {
+    font-size: 36px;
+    margin-bottom: 80px;
+    font-family: "Roboto", sans-serif;
+}
+
+.process h2 span {
+    color: #2065B0;
+}
+
+.process-card {
+    max-width: 1000px;
+    margin: 0 auto 80px;
+    background: white;
+    border-radius: 18px;
+    padding: 40px 60px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    position: relative;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+}
+
+.process-card.reverse {
+    flex-direction: row-reverse;
+}
+
+.content {
+    flex: 1;
+    text-align: left;
+}
+
+.content h3 {
+    font-size: 24px;
+    margin-bottom: 12px;
+    font-family: "Roboto", sans-serif;
+}
+
+.content p {
+    font-family: "Nunito", sans-serif;
+    font-size: 16px;
+    line-height: 26px;
+    color: #444;
+}
+
+.icon-box {
+    width: 140px;
+    height: 140px;
+    border-radius: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon-box img {
+    width: 100px;
+    height: auto;
+}
+
+.process-card:hover {
+    background: #032B43;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+}
+
+.process-card:hover .content h3 {
+    color: white;
+}
+
+.process-card:hover .content p {
+    color: rgba(255,255,255,0.7);
+}
+
+.process-card:hover .icon-box img {
+    filter: brightness(0) invert(1);
+}
+
+.step-label {
+    position: absolute;
+    right: -80px;
+    font-weight: 600;
+    color: #052b43;
+    font-family: "Nunito", sans-serif;
+}
+
+.step-label.step-left {
+    left: -80px;
+    right: auto;
+}
+
+.process-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 20px 30px;
+    background: #2065B0;
+    color: white;
+    text-decoration: none;
+    border-radius: 20px;
+    font-size: 15px;
+    font-family: "Nunito", sans-serif;
+    transition: all 0.5s ease;
+}
+
+.process-btn:hover {
+    background: #052b43;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+    transform: scale(1.05);
+}
+
+/* ===== EXPERIENCE SECTION ===== */
+.experiance {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background: #F1F8FF;
+    padding: 90px 0;
+}
+
+.experiance-left {
+    flex: 1;
+    padding: 0 100px;
+}
+
+.experiance-left h2 {
+    font-size: 44px;
+    color: #032B43;
+    font-family: "Roboto", sans-serif;
+    font-weight: 700;
+    line-height: 60px;
+    margin-bottom: 20px;
+}
+
+.experiance-left p {
+    font-size: 17px;
+    color: #000730;
+    font-family: "Nunito", sans-serif;
+    font-weight: 500;
+    line-height: 45px;
+}
+
+.experiance-right {
+    flex: 1;
+    text-align: center;
+}
+
+.experiance-right img {
+    width: 650px;
+    border-radius: 30px;
+}
+
+/* ===== BOOK SECTION ===== */
+.book {
+    border-bottom: 1px solid rgba(0,0,0,0.1);
+}
+
+.book-inner {
+    text-align: center;
+    padding: 100px 300px;
+}
+
+.book-inner h2 {
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 60px;
+    color: #032B43;
+    font-family: "Roboto", sans-serif;
+    margin-bottom: 20px;
+}
+
+.book-inner h2 span {
+    color: #FFAE42;
+    font-size: 35px;
+}
+
+.book-inner p {
+    color: #000730;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 45px;
+    font-family: "Nunito", sans-serif;
+}
+
+/* ===== TESTIMONIAL SECTION ===== */
+.testimonial {
+    text-align: center;
+    padding: 80px 0;
+    background: #fff;
+    font-family: "Roboto", sans-serif;
+    overflow: hidden;
+}
+
+.testimonial h2 {
+    font-size: 38px;
+    color: #032b43;
+    margin-bottom: 50px;
+}
+
+input[type="radio"] {
+    display: none;
+}
+
+.slider {
+    width: 100%;
+    margin: auto;
+    display: flex;
+    gap: 40px;
+    transition: 0.6s;
+}
+
+.card {
+    width: 700px;
+    padding: 40px;
+    border-radius: 25px;
+    color: #fff;
+    font-size: 15px;
+    line-height: 26px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    flex-shrink: 0;
+}
+
+.card h3 {
+    margin-top: 20px;
+    letter-spacing: 1px;
+}
+
+.stars {
+    color: #ffaf17;
+    font-size: 24px;
+    margin-top: 10px;
+}
+
+.c1 { background: #022c43; }
+.c2 { background: white; color: #032b43; }
+.c3 { background: #1b66d1; }
+
+#t1:checked ~ .slider { transform: translateX(370px); }
+#t2:checked ~ .slider { transform: translateX(0px); }
+#t3:checked ~ .slider { transform: translateX(-370px); }
+
+.dots {
+    margin-top: 40px;
+}
+
+.dots label {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #9ab5d8;
+    display: inline-block;
+    margin: 0 6px;
+    cursor: pointer;
+}
+
+#t1:checked ~ .dots label:nth-child(1) { background: #1b66d1; }
+#t2:checked ~ .dots label:nth-child(2) { background: #1b66d1; }
+#t3:checked ~ .dots label:nth-child(3) { background: #1b66d1; }
+
+/* ===== BUILD SECTION ===== */
+.build {
+    width: 100%;
+    padding: 90px 60px;
+}
+
+.build .build-inner {
+    background: #FFAE42;
+    text-align: center;
+    border-radius: 20px;
+    padding: 40px;
+}
+
+.build .build-inner h2 {
+    font-family: "Roboto", sans-serif;
+    font-size: 45px;
+    font-weight: 700;
+    line-height: 68px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.build .build-inner p {
+    font-size: 20px;
+    font-weight: 700;
+    font-family: "Nunito", sans-serif;
+    color: rgba(255,255,255,0.7);
+    margin-bottom: 20px;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    width: 100%;
+    padding: 70px 120px 30px;
+    border-top: 1px solid #d5dfe9;
+    font-family: "Roboto", sans-serif;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1.2fr;
+    gap: 60px;
+}
+
+.footer-left img {
+    margin-bottom: 20px;
+    width: 200px;
+    height: auto;
+}
+
+.footer-left p {
+    font-size: 17px;
+    font-weight: 600;
+    color: rgba(3, 43, 67, 0.7);
+    line-height: 30px;
+    width: 85%;
+}
+
+.footer-mid, .footer-right {
+    border-left: 2px solid rgba(3, 43, 67, 0.4);
+    padding-left: 40px;
+}
+
+.footer-mid h3, .footer-right h3 {
+    color: #032B43;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.footer-mid ul {
+    list-style: none;
+}
+
+.footer-mid ul li {
+    margin: 15px 0;
+    color: rgba(3, 43, 67, 0.7);
+    cursor: pointer;
+}
+
+.footer-mid ul li a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.footer-right p {
+    margin: 15px 0;
+    color: rgba(3, 43, 67, 0.7);
+}
+
+.icons {
+    margin-top: 20px;
+}
+
+.icons a {
+    text-decoration: none;
+    color: #032b43;
+    margin-right: 12px;
+    font-size: 22px;
+}
+
+hr {
+    margin-top: 60px;
+    border: 0;
+    height: 1px;
+    background: rgba(3, 43, 67, 0.27);
+}
+
+.copy {
+    text-align: center;
+    margin-top: 25px;
+    color: rgba(3, 43, 67, 0.6);
+}
+
+/* =========================== */
+/* ===== MEDIA QUERIES ===== */
+/* =========================== */
+
+/* ===== TABLET (768px - 1024px) ===== */
+@media screen and (max-width: 1024px) {
+    .nav-bar {
+        padding: 18px 50px;
+    }
+    
+    .logo img {
+        width: 250px;
+    }
+    
+    /* Show menu toggle on tablet */
+    .menu-toggle {
+        display: block;
+    }
+    
+    /* Hide nav links by default, show when active */
+    .nav-links {
+        position: fixed;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        background: white;
+        flex-direction: column;
+        gap: 0;
+        padding: 20px 0;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        z-index: 1000;
+        display: none;
+    }
+    
+    .nav-links.active {
+        display: flex;
+    }
+    
+    .nav-links a {
+        width: 100%;
+        text-align: center;
+        padding: 15px 0;
+        border-bottom: 1px solid #f0f0f0;
+    }
+    
+    .nav-links a:last-child {
+        border-bottom: none;
+    }
+    
+    /* Hide CTA button on tablet */
+    .nav-cta-btn {
+        display: none;
+    }
+    
+    .jeff-content {
+        height: auto;
+        min-height: 800px;
+        flex-direction: column;
+        padding: 50px 0;
+    }
+    
+    .jeff-content .left {
+        padding: 50px 30px 0 30px;
+        text-align: center;
+    }
+    
+    .left h1 {
+        font-size: 36px;
+        line-height: 50px;
+    }
+    
+    .left p {
+        font-size: 18px;
+        line-height: 32px;
+    }
+    
+    .jeff-content .right {
+        padding-right: 0;
+    }
+    
+    .jeff-content .right img {
+        transform: rotate(0deg);
+        max-width: 400px;
+        padding: 0;
+    }
+    
+    .info {
+        justify-content: center;
+    }
+    
+    .trusted-by {
+        flex-direction: column;
+        height: auto;
+        padding: 20px 0;
+    }
+    
+    .t-inner {
+        border-right: none;
+        border-bottom: 2px solid #032B4347;
+        width: 100%;
+        padding: 20px;
+    }
+    
+    .t-inner h5 {
+        font-size: 40px;
+    }
+    
+    .t-logos {
+        padding: 20px;
+        justify-content: flex-start;
+        gap: 40px;
+    }
+    
+    .t-logos img {
+        height: 35px;
+    }
+    
+    .coaching-ctnt {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        gap: 40px;
+        padding: 60px 30px;
+        min-height: auto;
+    }
+    
+    .male, .female {
+        height: 400px;
+    }
+    
+    .coaching, .why {
+        padding: 0;
+        text-align: center;
+    }
+    
+    .coaching h2, .why h2 {
+        font-size: 36px;
+        line-height: 50px;
+        text-align: center;
+    }
+    
+    .coaching p, .why p {
+        font-size: 16px;
+        line-height: 32px;
+        text-align: center;
+    }
+    
+    .male img, .female img {
+        width: 100%;
+        max-width: 400px;
+        height: 300px;
+    }
+    
+    .process {
+        padding: 60px 30px;
+    }
+    
+    .process-card {
+        flex-direction: column;
+        padding: 30px;
+        gap: 20px;
+    }
+    
+    .process-card.reverse {
+        flex-direction: column;
+    }
+    
+    .content {
+        text-align: center;
+    }
+    
+    .step-label {
+        position: static;
+        margin-top: 15px;
+        display: block;
+    }
+    
+    .step-label.step-left {
+        position: static;
+    }
+    
+    .experiance {
+        flex-direction: column;
+        padding: 60px 30px;
+        gap: 40px;
+    }
+    
+    .experiance-left {
+        padding: 0;
+        text-align: center;
+    }
+    
+    .experiance-right img {
+        width: 100%;
+        max-width: 500px;
+    }
+    
+    .book-inner {
+        padding: 60px 30px;
+    }
+    
+    .card {
+        width: 500px;
+    }
+    
+    #t1:checked ~ .slider { transform: translateX(0px); }
+    #t2:checked ~ .slider { transform: translateX(0px); }
+    #t3:checked ~ .slider { transform: translateX(0px); }
+    
+    .footer {
+        padding: 50px 30px;
+    }
+    
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .footer-mid, .footer-right {
+        border-left: none;
+        padding-left: 0;
+        border-top: 2px solid rgba(3, 43, 67, 0.4);
+        padding-top: 20px;
+    }
+}
+
+/* ===== MOBILE (up to 768px) ===== */
+@media screen and (max-width: 768px) {
+    .nav-bar {
+        padding: 15px 20px;
+    }
+    
+    .logo img {
+        width: 200px;
+    }
+    
+    .jeff-content .left {
+        padding: 30px 20px 0 20px;
+    }
+    
+    .left h1 {
+        font-size: 28px;
+        line-height: 40px;
+    }
+    
+    .left p {
+        font-size: 16px;
+        line-height: 28px;
+    }
+    
+    .info {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .jeff-cta-btn, .strt-btn {
+        width: 100%;
+        max-width: 300px;
+    }
+    
+    .jeff-content .right img {
+        max-width: 300px;
+    }
+    
+    .trusted-by .t-inner h5 {
+        font-size: 32px;
+    }
+    
+    .trusted-by .t-logos {
+        gap: 30px;
+        padding: 15px;
+    }
+    
+    .trusted-by .t-logos img {
+        height: 30px;
+    }
+    
+    .coaching-ctnt {
+        padding: 40px 20px;
+        gap: 30px;
+    }
+    
+    .male, .female {
+        height: 300px;
+    }
+    
+    .coaching h2, .why h2 {
+        font-size: 28px;
+        line-height: 40px;
+    }
+    
+    .coaching p, .why p {
+        font-size: 15px;
+        line-height: 28px;
+    }
+    
+    .male img, .female img {
+        height: 250px;
+        border-radius: 30px;
+    }
+    
+    .process {
+        padding: 40px 20px;
+    }
+    
+    .process h2 {
+        font-size: 28px;
+        margin-bottom: 40px;
+    }
+    
+    .process-card {
+        margin-bottom: 40px;
+        padding: 20px;
+    }
+    
+    .content h3 {
+        font-size: 20px;
+    }
+    
+    .content p {
+        font-size: 14px;
+        line-height: 22px;
+    }
+    
+    .experiance-left h2 {
+        font-size: 32px;
+        line-height: 42px;
+    }
+    
+    .experiance-left p {
+        font-size: 15px;
+        line-height: 28px;
+    }
+    
+    .book-inner h2 {
+        font-size: 32px;
+        line-height: 42px;
+    }
+    
+    .book-inner p {
+        font-size: 15px;
+        line-height: 28px;
+    }
+    
+    .card {
+        width: 300px;
+        padding: 20px;
+    }
+    
+    .build {
+        padding: 40px 20px;
+    }
+    
+    .build .build-inner h2 {
+        font-size: 32px;
+        line-height: 42px;
+    }
+    
+    .build .build-inner p {
+        font-size: 16px;
+    }
+}
+
+/* ===== SMALL MOBILE (up to 480px) ===== */
+@media screen and (max-width: 480px) {
+    .logo img {
+        width: 150px;
+    }
+    
+    .left h1 {
+        font-size: 24px;
+        line-height: 35px;
+    }
+    
+    .left p {
+        font-size: 14px;
+        line-height: 24px;
+    }
+    
+    .jeff-content .right img {
+        max-width: 250px;
+    }
+    
+    .trusted-by .t-inner h5 {
+        font-size: 28px;
+    }
+    
+    .trusted-by .t-logos img {
+        height: 25px;
+    }
+    
+    .coaching h2, .why h2 {
+        font-size: 24px;
+        line-height: 35px;
+    }
+    
+    .coaching p, .why p {
+        font-size: 14px;
+        line-height: 24px;
+    }
+    
+    .male img, .female img {
+        height: 200px;
+        border-radius: 20px;
+    }
+    
+    .process-btn {
+        padding: 15px 20px;
+        font-size: 14px;
+    }
+    
+    .process-card {
+        padding: 15px;
+    }
+    
+    .icon-box {
+        width: 100px;
+        height: 100px;
+    }
+    
+    .icon-box img {
+        width: 70px;
+    }
+    
+    .experiance-left h2 {
+        font-size: 26px;
+        line-height: 36px;
+    }
+    
+    .book-inner {
+        padding: 40px 15px;
+    }
+    
+    .book-inner h2 {
+        font-size: 26px;
+        line-height: 36px;
+    }
+    
+    .build .build-inner h2 {
+        font-size: 26px;
+        line-height: 36px;
+    }
+}

@@ -1,0 +1,641 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+}
+body::-webkit-scrollbar{
+  display: none;
+}
+body{
+  overflow-x: hidden;
+}
+.worden{
+  background-color: rgba(244, 243, 239, 1);
+}
+.navbar{
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+.nav-v{
+  min-width: 45%;
+  height: auto;
+  overflow: hidden;
+}
+.navlogo{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.navlogo img{
+  width: 90px;
+}
+.hero{
+  min-height: 600px;
+  display: flex;
+  gap: 30px;
+  text-align: center;
+}
+.left{
+  width: 25%;
+}
+.shadow{
+  display: flex;
+  justify-content: flex-start;
+  width: 40%;
+  height: 8%;
+  border-top: 1px solid black;
+  border-right: 1px solid black;
+  border-top-right-radius: 80px;
+  padding: 10px 10px 0px 0px;
+  overflow: hidden;
+}
+.shadow img{
+ border-top-right-radius: 80px;
+ width: 100%;
+}
+.couple{
+  height: 85%;
+  border-right: 1px solid rgba(212, 175, 55, 1);
+  border-bottom:1px solid rgba(212, 175, 55, 1);
+  border-top-right-radius: 80px;
+  border-bottom-right-radius: 80px;
+  padding: 0px 10px 10px 0px;
+  background-color:  rgba(212, 175, 55, 1);
+}
+.middle{
+  width: 50%;
+  margin-top: 100px;
+}
+.middle h1{
+  color: rgba(13, 27, 42, 1);
+  text-transform: uppercase;
+  font-size: 3rem;
+  line-height: 0.7;
+  font-weight: 600;
+}
+#geleefd{
+  color: rgba(212, 175, 55, 1);
+}
+#denken{
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+.middle h2{
+  text-transform: capitalize;
+  font-size: 1.15rem;
+  color: rgba(13, 27, 42, 1);
+  line-height: 2;
+}
+.middle p{
+  margin-top: 5px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height:2;
+  color: rgba(13, 27, 42, 0.8);
+}
+.middle #zodra{
+  margin-bottom: 30px;
+}
+.middle a{
+  background-color: rgba(14, 32, 68, 1);
+  padding: 15px 25px;
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+  transition: all 0.5s ease;
+}
+.right{
+  height: 100%;
+  display: flex;
+  width: 25%;
+  border-left:1px solid black;
+  border-bottom: 1px solid black;
+  border-top-left-radius: 80px;
+  border-bottom-left-radius: 80px;
+  padding: 0px 0px 10px 10px;
+}
+.left .couple img{
+ border-top-right-radius: 80px;
+ border-bottom-right-radius: 80px;
+ width: 100%;
+ height: 500px;
+ object-fit: cover;
+}
+.right img{
+  border-top-left-radius: 80px;
+  border-bottom-left-radius: 80px;
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+}
+.deze{
+  text-align: center;
+  padding: 100px 0px 100px 0;
+  background-color: rgba(237, 235, 212, 0.3);
+}
+.deze h2{
+  color: rgba(13, 27, 42, 1);
+  font-size: 3rem;
+  font-weight:600;
+}
+.deze h2 span{
+  color: rgba(212, 175, 55, 1);
+}
+.deze p{
+  font-size: 1.5rem;
+  color: rgba(13, 27, 42, 0.8);
+  line-height: 2;
+  font-weight: 400;
+}
+.oorsprong{
+  min-height: 500px;
+  display: flex;
+}
+.oorsprong .white{
+  width: 30%;
+  display: flex;
+  align-items: center;
+  background-color: rgba(237, 235, 212, 0.3);
+  padding: 20px 0 20px 0;
+  position: relative;
+}
+.oorsprong .white img{
+  object-position: center;
+  object-fit: cover;
+  position: absolute;
+  right:-100px;
+  border-radius: 50px;
+  width: 90%;
+  height: 90%;
+}
+.oorsprong .blue{
+  width: 70%;
+  background-color: rgba(13, 27, 42, 1);
+}
+.blue-content{
+  padding: 50px 170px 0 170px;
+}
+.blue-content h2{
+  font-size: 2.6rem;
+  font-weight: 600;
+  color: white;
+  padding-bottom: 10px;
+}
+.blue-content h2 span{
+  color: rgba(212, 175, 55, 1);
+}
+.blue-content p{
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.7);
+  padding-bottom: 15px;
+}
+.blue-content a{
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 15px 25px;
+  text-decoration: none;
+  color: white;
+  background-color:rgba(212, 175, 55, 1);
+}
+.steps{
+  text-align:center;
+  padding:50px 0;
+  background-color: rgba(237, 235, 212, 0.3);
+}
+.steps h2{
+  font-size: 2.5rem;
+  font-weight: 600;
+}
+.steps h2 span{
+  color:#DAB22F;
+  font-size: 2.5rem;
+}
+
+.steps-wrapper{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:50px;
+  margin-top:50px;
+  flex-wrap:wrap;
+}
+
+/* --- Cards --- */
+.step-card{
+  width:300px;
+  padding:80px 30px;
+  border-radius:40% 40% 50% 40%;
+  position:relative;
+  box-shadow:0 0 40px rgba(255,255,255,.1);
+  line-height:26px;
+  outline: 1px dashed black;
+  outline-offset: 10px;
+  transform: rotate(5deg);
+}
+.step-card > p{
+  transform: rotate(-5deg);
+}
+
+.dark{
+  background:#071628;
+  color: white;
+}
+
+.yellow{
+  background:#D1A82B;
+  color:black;
+  font-weight:bold;
+  padding:95px 30px;
+}
+/* Step Badge */
+.step-badge{
+  position:absolute;
+  top:10px;
+  left:0px;
+  background:#E7C441;
+  width:35px;
+  height:35px;
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  font-weight:bold;
+  font-size:1rem;
+}
+.two{
+  background-color: rgba(13, 27, 42, 1);
+  color: white;
+}
+
+/* Arrows */
+.arrow{
+  font-size:50px;
+  color:#D1A82B;
+}
+
+/* CTA Button */
+.cta{
+  padding:15px 35px;
+  border:none;
+  background:#071628;
+  color:white;
+  font-weight: 600;
+  cursor:pointer;
+  transform: translateY(30px);
+}
+.praktische{
+  color:white;
+  background-color: rgba(237, 235, 212, 0.3);
+  padding:50px 60px;
+}
+/* Layout */
+.praktische-content{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:50px;
+}
+
+/* LEFT */
+.pra-left{
+  background-color:rgba(13, 27, 42, 1);
+  width: 80%;
+  padding: 80px 300px 30px 40px;
+  border-radius: 50px;
+}
+.left h2{
+  font-size:45px;
+  letter-spacing:2px;
+}
+
+.row{
+  display:flex;
+  justify-content:space-between;
+  font-size:1rem;
+  margin:15px 0;
+}
+#doorgang {
+  font-size: 0.7rem;
+  align-self: center;
+}
+
+hr{
+  border:1px solid rgba(255,255,255,.2);
+}
+
+.note{
+  margin:20px 0 0 0;
+  color:#d8d8d8;
+  line-height:25px;
+}
+
+/* Button */
+.cta{
+  background:#d4b034;
+  border:none;
+  padding:15px 30px;
+  cursor:pointer;
+  font-weight:bold;
+  margin-bottom: 30px;
+}
+
+.cta:hover{
+  background:#c6a023;
+}
+
+/* RIGHT BLOB IMAGE */
+.pra-right{
+  width:20%;
+  height: 100%;
+  display:flex;
+  justify-content:center;
+  position: relative;
+  right: 200px;
+
+}
+
+.blob{
+  width: 100%;
+  height: 100%;
+  clip-path: ellipse(50% 45%);
+  transform: rotate(-20deg) scale(2);
+}
+
+.blob img{
+  width:100%;
+  height:100%;
+  transform: rotate(20deg);
+  object-fit:cover;
+}
+footer{
+  background-color:rgba(13, 27, 42, 1);
+  border-top-left-radius: 80px;
+  border-top-right-radius: 80px;
+  text-align: center;
+}
+.foot-panel{
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+.foot-v{
+  min-width: 45%;
+  height: auto;
+  overflow: hidden;
+}
+.foot-logo{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.foot-logo img{
+  width: 90px;
+}
+.foot-panel2{
+  font-size: 1rem;
+  line-height: 2;
+  font-weight: 500;
+  color:rgba(255, 255, 255, 0.8);
+  transform: translate(-50% -50%);
+}
+hr{
+  color: rgba(255, 255, 255, 0.42);
+  margin:20px 0 ;
+}
+.foot-panel3{
+  font-size: 1rem;
+  line-height: 2;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.8);
+  transform: translate(-50% -50%);
+  padding-bottom: 20px;
+}
+
+/* Responsive */
+@media(max-width:1050px){
+ .middle{
+  margin-top: 80px;
+}
+.middle h1{
+  font-size: 2.3rem;
+}
+#denken{
+  font-size: 1.2rem;
+}
+.middle h2{
+  font-size: 1rem;
+}
+.middle p{
+  font-size: 0.75rem;
+}
+.middle a{
+  font-size: .8rem;
+}
+.deze{
+  padding: 50px 0;
+}
+.deze h2{
+  font-size: 2.5rem;
+}
+.deze p{
+  font-size: 1.4rem;
+}
+.oorsprong h2{
+  font-size: 1.7rem;
+}
+.oorsprong p{
+  font-size: 0.8rem;
+}
+.oorsprong a{
+  font-size: 0.7rem;
+}
+.blue-content{
+  padding: 70px 120px 0;
+}
+}
+@media(max-width:768px){
+  .navbar{
+    height: 50px;
+  }
+  .navlogo img{
+    width: 40px;
+  }
+  .right{
+    display: none;
+  }
+  .left{
+    width: 40%;
+  }
+  .middle{
+    width: 60%;
+  }
+  .middle h1{
+    font-size: 2rem;
+  }
+  .middle h1 #denken{
+    font-size: 1.4rem;
+  }
+  .middle h2{
+    font-size: 1.2rem;
+    line-height: 1.3;
+  }
+  .middle p{
+    font-size: 0.8rem;
+  }
+  .middle a{
+    font-size: 0.7rem;
+  }
+  .deze h2{
+    font-size:2rem ;
+  }
+  .deze p{
+    font-size: 1rem;
+  }
+  .oorsprong{
+    min-height: 350px;
+  }
+  .oorsprong h2{
+    font-size: 1.3rem;
+  }
+  .oorsprong p{
+    font-size: 0.5rem;
+  }
+  .oorsprong a{
+    font-size: 0.6rem;
+    padding: 10px 15px;
+  }
+  .blue-content{
+    padding: 50px 120px 0;
+  }
+  .steps h2{
+    font-size: 2rem;
+  }
+  .steps-wrapper{
+    flex-direction:column;
+  }
+  .arrow{
+    transform:rotate(90deg);
+  }
+  .praktische{
+    padding: 0;
+  }
+  .praktische-content{
+    flex-direction:column;
+    text-align:center;
+  }
+  .pra-left{
+    width: 90%;
+    padding: 50px;
+  }
+  .right{
+    width:100%;
+  }
+
+  .blob{
+    width:95%;
+    display: none;
+  }
+}
+@media(max-width:430px){
+  .navbar{
+    overflow: hidden;
+  }
+  .hero{
+    display: block;
+  }
+  .left{
+    width: 90%;
+  }
+  .middle{
+    width: 100%;
+    padding: 0 20px;
+  }
+  .middle h1{
+    font-size: 1.7rem;
+    line-height: 1;
+  }
+  .middle h1 #denken{
+    font-size: 1.4rem;
+    line-height: 1.3;
+  }
+  .middle h2 {
+    font-size: 1.3rem;
+    font-weight: 600;
+  }
+  .middle a{
+    font-weight: 400;
+    font-size: 0.6rem;
+  }
+  .oorsprong{
+  height: 100%;
+  display: block;
+}
+.oorsprong .white{
+  padding: 0;
+  height: 200px;
+  width: 100%;
+  display: block;
+  overflow: hidden;
+}
+.oorsprong .white img{
+  border-radius: 40px;
+  height: 200px;
+  left:0px;
+  width: 100%;
+  height: 100%;
+}
+.oorsprong .blue{
+  text-align: center;
+  border-radius: 30px;
+  width: 100%;}
+
+.blue-content{
+  padding: 20px 10px 10px 10px;
+}
+.blue-content h2{
+  font-size: 1.5rem;
+}
+.blue-content p{
+  font-size: 0.7rem;
+}
+.blue-content a{
+  font-size: 0.5rem;
+  padding: 5px 15px;
+}
+.steps h2{
+  font-size: 1.3rem;
+}
+.steps h2 span{
+  font-size: 1.3rem;
+}
+.steps-wrapper {
+  gap: 10px;
+}
+.praktische  span{
+  font-size: 0.7rem;
+}
+.praktische p{
+  font-size: 0.7rem;
+}
+.foot-panel{
+  overflow: hidden;
+}
+.foot-logo img{
+  width: 50px;
+}
+.foot-panel2 p{
+  font-size: 0.7rem;
+}
+.foot-panel3 p{
+  font-size: 0.5rem;
+}
+}
